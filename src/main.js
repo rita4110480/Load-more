@@ -1,4 +1,5 @@
 import axios from 'axios';
+import "./css/styles.css";
 
 const API_KEY = '59210367-b3a9d285d519186a2369abcb9';
 
@@ -41,7 +42,7 @@ const loadImages = async () => {
     renderImages(hits);
     page += 1;
   } catch (error) {
-    console.log(error);
+    console.log(error.message);
   }
 };
 loadImages();
